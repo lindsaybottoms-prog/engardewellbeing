@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { href: '/services', label: 'Services' },
   { href: '/projects', label: 'Projects & Impact' },
   { href: '/speaking', label: 'Speaking' },
+  { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
 ];
 
