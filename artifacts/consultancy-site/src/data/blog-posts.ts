@@ -153,6 +153,46 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'family-fencing-and-work-finding-room-for-all-three',
+    title: 'Family, fencing and work: finding room for all three',
+    date: '2026-09-20',
+    category: 'Life & Sport',
+    excerpt:
+      'I came away from my first senior satellite fencing competition in 11 years wanting more. I am still working out how to make room for that, alongside family life, work and everything else I love.',
+    sections: [
+      {
+        paragraphs: [
+          `I have just competed at my first senior satellite fencing competition in 11 years. I loved it, and I came away wanting more.`,
+          `I know I can do better. I want to train more, compete more and see what I can still achieve. It is exciting to feel that desire so strongly.`,
+          `But I also came home wondering how on earth I could fit any more in.`,
+          `I have a two-year-old son and a daughter who is about to turn seven. I love them and want to be there as they grow up. I work full time in a job I love and give a huge amount of myself to. And I still have ambitions in fencing.`,
+          `The difficult thing is that I want time for all of it. An extra training session would be lovely, but the time has to come from somewhere. Usually, that means less time with the children, a later bedtime or squeezing something else into an already full day.`,
+          `Most mornings start with getting the children up, dressed and fed. Then I become the crazy lady walking two sausage dogs, pushing my son in the pram and accompanying my daughter to school.`,
+          `Getting through the school involves carrying the dogs while pushing the pram. Thankfully, people often help. I must be quite a sight. But there isn’t time to do the school run, come home, walk the dogs and then start work. So we all go together.`,
+          `It is a fairly accurate picture of how I manage a lot of my life: trying to get several things done at once and being grateful when someone lends a hand.`,
+          `After work, there is dinner. I enjoy cooking and cook every evening, often making various versions to accommodate the fussiness of all of us. The children need feeding, the dishes need washing, the dogs need walking and there is homework to do, although thankfully not much at this age.`,
+          `There are also moments I want to enjoy without one eye on the clock. I love my daughter’s desire to learn and hearing her read each night. I want to be present for those things. They matter to me.`,
+          `By the time the children are eventually in bed and the dogs have been walked, there is very little energy left in the tank.`,
+          `I still get to a fencing lesson and to training. I fit fitness into my working day, helped enormously by having a gym next to my office. I know how fortunate I am to have that.`,
+          `But every option has a compromise. If I train earlier, before the children go to bed, I know they miss me. If I train later, I am already tired and the evening gets pushed back further. If I go away to compete, I get something I really want, but I also miss time at home that I want too.`,
+          `That is the bit I find difficult. I can be excited about going fencing and still feel pulled towards being at home. I can love an evening with the children and still wish I had been able to train.`,
+          `And fitting training into the diary is only part of it. There also needs to be room to recover.`,
+          `A training session might fit into an hour between other commitments. Recovery is harder to find space for when the rest of the day is full, the jobs still need doing and sleep doesn’t come easily.`,
+          `Over the summer, when a lot of the usual pressures were off, I watched my heart rate variability, or HRV, increase. Within days of returning to my routine, it had dropped to incredibly low levels again. The numbers don’t tell the whole story, but the change was striking alongside how I felt.`,
+          `I struggle with insomnia, which makes everything harder. I am also “that age”, with the added joy of overheating when I would really like to be asleep.`,
+          `Then there is Crohn’s disease and a fatigue I find difficult to describe. Some days, the energy available feels very different from the energy the day requires. I can feel that if I want to fence, I have to push through the tiredness. But I also have to work out when I need to rest. That is another decision to make when I am already tired.`,
+          `As an exercise and health sciences professor, I spend a lot of time thinking about exercise and health. Knowing that recovery matters doesn’t magically create the time or the sleep needed for it.`,
+          `What this competition reminded me is that my ambition is still very much there. I loved being back in that environment. I came away thinking about what I could improve and when I could compete again.`,
+          `And that makes the balancing act feel even harder, because I have had a reminder of something I want more of.`,
+          `I don’t have a neat answer. Some weeks I manage it better than others. I am grateful for my family, my work and the opportunity to keep fencing, and I still find it exhausting trying to give enough to each of them.`,
+          `I don’t think we give enough thought to athletes pursuing sporting dreams alongside raising children and working full time. Behind a result are all the things that made getting to the competition possible: school runs, work commitments, meals, bedtime stories, help from other people and training squeezed into the gaps. There is also the tiredness that arrives at the competition with you.`,
+          `I want to watch my children grow up. I want to give my best at work. And I want to find out what I can still achieve in fencing.`,
+          `I came away from my first senior satellite in 11 years wanting more. I am still working out how to make room for that, alongside everything else I love.`,
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
